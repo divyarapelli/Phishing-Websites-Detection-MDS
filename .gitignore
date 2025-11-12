@@ -1,0 +1,27 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.Python
+build/
+dist/
+*.egg-info/
+
+# CatBoost training logs
+catboost_info/
+tmp/
+
+# Datasets and models
+*.csv
+pickle/
+pickle/*.pkl
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+.DS_Store
+Thumbs.db
